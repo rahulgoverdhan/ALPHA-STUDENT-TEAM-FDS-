@@ -92,21 +92,17 @@ curl http://localhost:5000/members/<member_id>
 ```
 
 ## Sample Test Data
+1. Name: `P Rohit`
+   - Role: `Leader`
+   - Email: `perlarohit685@gmail.com`
 
-1. Name: `Aarav Sharma`
-   - Role: `Frontend Developer`
-   - Email: `aarav@example.com`
-   - Details: `Handles React UI and component architecture.`
+2. Name: `rahul govardhan`
+   - Role: `developer`
+   - Email: `rahulgovardhen300@gmail.com`
 
-2. Name: `Meera Singh`
-   - Role: `Backend Developer`
-   - Email: `meera@example.com`
-   - Details: `Builds APIs and integrates MongoDB models.`
-
-3. Name: `Kabir Patel`
-   - Role: `UI/UX Designer`
-   - Email: `kabir@example.com`
-   - Details: `Designs clean and accessible user experiences.`
+3. Name: `V Subba Reddy`
+   - Role: `Designer`
+   - Email: `reddysubba3253@gmail.com`
 
 ## Notes
 
